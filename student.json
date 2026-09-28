@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "age": 20,
+    "gender": "Male",
+    "course": "B.Tech CSE",
+    "year": 2,
+    "cgpa": 8.7,
+    "city": "Delhi"
+  },
+  {
+    "id": 2,
+    "name": "Priya Verma",
+    "age": 19,
+    "gender": "Female",
+    "course": "B.Tech IT",
+    "year": 1,
+    "cgpa": 9.1,
+    "city": "Lucknow"
+  },
+  {
+    "id": 3,
+    "name": "Rohan Gupta",
+    "age": 21,
+    "gender": "Male",
+    "course": "B.Tech CSE",
+    "year": 3,
+    "cgpa": 8.2,
+    "city": "Kanpur"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Singh",
+    "age": 20,
+    "gender": "Female",
+    "course": "B.Tech AI",
+    "year": 2,
+    "cgpa": 9.4,
+    "city": "Ghaziabad"
+  },
+  {
+    "id": 5,
+    "name": "Aditya Yadav",
+    "age": 22,
+    "gender": "Male",
+    "course": "B.Tech ECE",
+    "year": 4,
+    "cgpa": 7.9,
+    "city": "Gorakhpur"
+  },
+  {
+    "id": 6,
+    "name": "Neha Patel",
+    "age": 19,
+    "gender": "Female",
+    "course": "B.Tech CSE",
+    "year": 1,
+    "cgpa": 8.9,
+    "city": "Ahmedabad"
+  },
+  {
+    "id": 7,
+    "name": "Karan Mehta",
+    "age": 21,
+    "gender": "Male",
+    "course": "B.Tech ME",
+    "year": 3,
+    "cgpa": 7.8,
+    "city": "Jaipur"
+  },
+  {
+    "id": 8,
+    "name": "Ananya Roy",
+    "age": 20,
+    "gender": "Female",
+    "course": "B.Tech CSE",
+    "year": 2,
+    "cgpa": 9.0,
+    "city": "Kolkata"
+  },
+  {
+    "id": 9,
+    "name": "Vikram Joshi",
+    "age": 22,
+    "gender": "Male",
+    "course": "B.Tech Civil",
+    "year": 4,
+    "cgpa": 8.1,
+    "city": "Pune"
+  },
+  {
+    "id": 10,
+    "name": "Ishita Kapoor",
+    "age": 21,
+    "gender": "Female",
+    "course": "B.Tech CSE",
+    "year": 3,
+    "cgpa": 9.3,
+    "city": "Chandigarh"
+  }
+]
