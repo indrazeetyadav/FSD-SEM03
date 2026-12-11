@@ -1,32 +1,52 @@
+
 const express = require('express');
-const mmongoose = require('mongoose');
+const mongoose = require('mongoose');
 const app = express();
-// read html from data
-app.use(express.urlencoded({extended:true}));
-//connect to mongdb
-mongoose.connect("mongodb://localhost:27017/StudentData")
-    .then(() => console,log("MongoDB connected"))
+const path = require('path');
+
+// Read HTML form data
+app.use(express.urlencoded({ extended: true }));
+
+// Connect to MongoDB
+mongoose.connect("mongodb://127.0.0.1:27017/StudentData")
+    .then(() => console.log("MongoDB connected"))
     .catch(err => console.log(err));
-//create student schema
-const studentSchema=new mongoose.Schema({
-    name:String,
-    email:String,
-    rollno:Number,
-    branch:String
+
+// Create student schema
+const studentSchema = new mongoose.Schema({
+    name: String,
+    email: String,
+    rollno: Number,
+    branch: String
 });
-//create student model
-const student=mongoose.model("Student", studentSchema);
-//display html form
-const path=require('path');
-app.get('/',(res)=>{
-    res.sendFile(path.join(_dirname, 'index.html'));
+
+// Create student model
+const Student = mongoose.model("Student", studentSchema);
+
+// Display HTML form
+app.get('/', (req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
-//store student data in mongodb
-app.post('/addstudent',async(req,res)=>{
-    const student =new Student({
-        name:req.body.name,
-        email:req.body.email,
-        rollno:req.body.rollno,
-        branch:req.body.branch
-    });await student()
-})
+
+// Store student data in MongoDB
+app.post('/addstudent', async (req, res) => {
+    try {
+        const student = new Student({
+            name: req.body.name,
+            email: req.body.email,
+            rollno: req.body.rollno,
+            branch: req.body.branch
+        });
+
+        await student.save();
+
+        res.send("Student added successfully!");
+    } catch (err) {
+        res.send("Error: " + err.message);
+    }
+});
+
+// Start server
+app.listen(3000, () => {
+    console.log("Server running at http://localhost:3000");
+});
